@@ -1,9 +1,6 @@
-Sat Nov 28 17:39:25 UTC 2026
-stations (stations) http=000fail bytes=0
-
-visual (visual) http=000fail bytes=0
-
-starlink (starlink) http=000fail bytes=0
-
-active (active) http=000fail bytes=0
-
+Sun Nov 29 17:58:26 UTC 2026
+stations (stations) http=200 bytes=2184
+visual (visual) http=200 bytes=26040
+starlink (starlink) http=200 bytes=1777104
+active (active) http=200 bytes=2656920
+active after dropping Starlink: bytes=879816

@@ -1,6 +1,6 @@
-Mon Nov 30 22:43:05 UTC 2026
+Wed Dec  2 07:03:21 UTC 2026
 stations (stations) http=200 bytes=2016
 visual (visual) http=200 bytes=26040
 starlink (starlink) http=200 bytes=1776432
-active (active) http=200 bytes=2655744
-active after dropping Starlink: bytes=879144
+active (active) http=200 bytes=2655240
+active after dropping Starlink: bytes=878640
